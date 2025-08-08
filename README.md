@@ -1,2 +1,2 @@
 # SLSBA
-wed site for Sri Lanka School Badminton Association  
+web site for Sri Lanka School Badminton Association  
